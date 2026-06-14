@@ -1,0 +1,114 @@
+/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Full page styling */
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Counter card */
+.container {
+  background-color: white;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  min-width: 450px;
+}
+
+/* Main heading */
+.container h1 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 2.2rem;
+}
+
+/* Counter display */
+.count {
+  font-size: 5rem;
+  font-weight: bold;
+  color: #4f46e5;
+  margin-bottom: 30px;
+}
+
+/* Buttons container */
+.btn-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* Common button styles */
+.btn {
+  border: none;
+  padding: 14px 28px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Button hover effect */
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+/* Button click effect */
+.btn:active {
+  transform: scale(0.95);
+}
+
+/* Increment button */
+.increment {
+  background: linear-gradient(135deg, #00c853, #00e676);
+}
+
+.increment:hover {
+  box-shadow: 0 6px 15px rgba(0, 200, 83, 0.4);
+}
+
+/* Decrement button */
+.decrement {
+  background: linear-gradient(135deg, #ff1744, #ff5252);
+}
+
+.decrement:hover {
+  box-shadow: 0 6px 15px rgba(255, 23, 68, 0.4);
+}
+
+/* Reset button */
+.reset {
+  background: linear-gradient(135deg, #ff9100, #ffb300);
+}
+
+.reset:hover {
+  box-shadow: 0 6px 15px rgba(255, 145, 0, 0.4);
+}
+
+/* Mobile responsive */
+@media (max-width: 500px) {
+  .container {
+    min-width: 90%;
+    padding: 25px;
+  }
+
+  .count {
+    font-size: 4rem;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
